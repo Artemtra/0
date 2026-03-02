@@ -1,0 +1,5 @@
+/home/student/RiderProjects/ConsoleApp1/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.csproj.AssemblyReference.cache
+/home/student/RiderProjects/ConsoleApp1/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+/home/student/RiderProjects/ConsoleApp1/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.AssemblyInfoInputs.cache
+/home/student/RiderProjects/ConsoleApp1/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.AssemblyInfo.cs
+/home/student/RiderProjects/ConsoleApp1/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.csproj.CoreCompileInputs.cache
